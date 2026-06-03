@@ -4,8 +4,6 @@ A Machine Learning web application that predicts the price category of a smartph
 
 ## 🚀 Live Demo
 
-Add your Streamlit deployment link here:
-
 ```text
 https://kartik-mobile-price-range-classifier.streamlit.app/
 ```
